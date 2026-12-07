@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+.ipynb_checkpoints/
+
+# Data downloaded by scripts/download_data.py
+data/raw/
+
+# CmdStan build outputs: keep only the .stan sources
+stan/*
+!stan/*.stan
+*.hpp
+*.o
+*.d
+
+# OS
+.DS_Store
